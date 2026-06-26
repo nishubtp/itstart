@@ -1,0 +1,27 @@
+# WordPress Cache
+wp-content/cache/
+wp-content/upgrade/
+
+# Backup Plugins
+wp-content/ai1wm-backups/
+wp-content/updraft/
+wp-content/uploads/updraft/
+
+# Logs
+*.log
+
+# Zip Files
+*.zip
+
+# Node Modules
+node_modules/
+
+# Composer
+vendor/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
